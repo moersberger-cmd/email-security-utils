@@ -1,0 +1,45 @@
+[build-system]
+requires = ["hatchling>=1.24"]
+build-backend = "hatchling.build"
+
+[project]
+name = "email-security-utils"
+version = "1.0.0"
+description = "Zero-dependency DMARC (RFC 7489) and SPF (RFC 7208) record parsers plus AES-256-GCM ephemeral note encryption reference."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [
+  {name = "Marvin Mörsberger (MoersbergerIT)", email = "kontakt@moersbergerit.de"}
+]
+keywords = ["dmarc", "spf", "email-security", "rfc7489", "rfc7208", "dns", "aes-256-gcm", "privacy"]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Operating System :: OS Independent",
+]
+
+[project.urls]
+"Homepage" = "https://dmarc.moersbergerit.de/"
+"SealedInbox" = "https://sealedinbox.eu/"
+"MailCheck" = "https://mailcheck.moersbergerit.de/"
+"Repository" = "https://github.com/moersberger-cmd/email-security-utils"
+
+[tool.hatch.build.targets.wheel]
+only-include = ["email_sec.py"]
+
+[tool.hatch.build.targets.wheel.force-include]
+"email_sec.py" = "email_sec.py"
+
+[tool.hatch.build.targets.sdist]
+include = [
+  "email_sec.py",
+  "README.md",
+  "LICENSE",
+  "tests/*.py",
+]

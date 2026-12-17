@@ -1,0 +1,41 @@
+{
+  "name": "email-security-utils",
+  "version": "1.0.0",
+  "description": "Zero-dependency DMARC (RFC 7489) and SPF (RFC 7208) record parsers plus AES-256-GCM ephemeral note encryption reference.",
+  "type": "module",
+  "main": "./email-sec.mjs",
+  "exports": {
+    ".": "./email-sec.mjs"
+  },
+  "files": [
+    "email-sec.mjs",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test tests/*.mjs"
+  },
+  "keywords": [
+    "dmarc",
+    "spf",
+    "email-security",
+    "rfc7489",
+    "rfc7208",
+    "dns",
+    "aes-256-gcm",
+    "privacy"
+  ],
+  "author": "Marvin Mörsberger (MoersbergerIT) <kontakt@moersbergerit.de> (https://www.moersbergerit.de/)",
+  "license": "MIT",
+  "homepage": "https://dmarc.moersbergerit.de/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/moersberger-cmd/email-security-utils.git"
+  },
+  "bugs": {
+    "url": "https://github.com/moersberger-cmd/email-security-utils/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
